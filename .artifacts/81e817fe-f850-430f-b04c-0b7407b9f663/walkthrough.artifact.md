@@ -20,8 +20,9 @@ O aplicativo DynDNS Monitor foi implementado com sucesso, seguindo as diretrizes
 - **BootReceiver:** Reinicia o monitoramento automaticamente após o reboot do dispositivo, caso estivesse ativo.
 - **Idempotência:** Garantia de que múltiplas chamadas de ativação não criem interfaces duplicadas ou vazamentos de recursos.
 
-## Estrutura do Projeto
+## Estrutura do Projeto (Atualizada)
 
+- **Package Base:** `br.com.yotha.dyndns`
 - `domain/model/`: Definições de estado (`VpnStatus`) e configuração (`AppMonitoringConfig`).
 - `data/service/`: Lógica central do `VpnService` e do monitor de apps.
 - `data/repository/`: Persistência de configurações via `PreferencesManager`.

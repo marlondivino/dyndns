@@ -1,13 +1,13 @@
 # Tarefas de Refatoração - Nome do Pacote
 
-- [ ] Configuração do Gradle
-    - [ ] Atualizar `namespace` e `applicationId` em `app/build.gradle.kts`
-- [ ] Refatoração de Código Fonte (Main)
-    - [ ] Mover arquivos para `br/com/yotha/dyndns`
-    - [ ] Atualizar declarações de `package`
-    - [ ] Atualizar `import` em todos os arquivos
-- [ ] Refatoração de Testes
-    - [ ] Atualizar pacotes em `androidTest`
-    - [ ] Atualizar pacotes em `test`
-- [ ] Verificação
-    - [ ] Executar `gradle assembleDebug`
+- [x] Configuração do Gradle
+    - [x] Atualizar `namespace` e `applicationId` em `app/build.gradle.kts`
+- [x] Refatoração de Código Fonte (Main)
+    - [x] Mover arquivos para `br/com/yotha/dyndns`
+    - [x] Atualizar declarações de `package`
+    - [x] Atualizar `import` em todos os arquivos
+- [x] Refatoração de Testes
+    - [x] Atualizar pacotes em `androidTest`
+    - [x] Atualizar pacotes em `test`
+- [x] Verificação
+    - [x] Executar `gradle assembleDebug`
