@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">DynDNS Monitor</string>
+    <string name="vpn_notification_title">DNS Customizado Ativo</string>
+    <string name="vpn_notification_text">Monitorando aplicativo e aplicando configurações de DNS.</string>
+    <string name="monitor_notification_title">Monitoramento de App Ativo</string>
+    <string name="monitor_notification_text">DynDNS está monitorando transições de apps.</string>
+    <string name="monitor_channel_name">Monitoramento de Aplicativos</string>
+    <string name="vpn_channel_name">Serviço de VPN</string>
+
+    <string name="status_idle">Aguardando ativação...</string>
+    <string name="status_monitoring">Monitorando: %1$s</string>
+    <string name="status_vpn_active">VPN Ativa com DNS: %1$s</string>
+    <string name="status_missing_permissions">Permissões Necessárias</string>
+
+    <string name="label_dns_ip">IP do Servidor DNS</string>
+    <string name="label_target_package">Pacote do App Alvo</string>
+    <string name="btn_start_monitor">Iniciar Monitoramento</string>
+    <string name="btn_stop_monitor">Parar Monitoramento</string>
+    <string name="btn_grant_usage_access">Conceder Acesso ao Uso</string>
+
+    <string name="error_invalid_ip">IP IPv4 inválido</string>
+    <string name="error_invalid_package">Pacote inválido</string>
+</resources>
